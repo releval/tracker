@@ -101,6 +101,7 @@ export async function startHarness(): Promise<HarnessInfo> {
         "Host=postgres;Port=5432;Database=releval;Username=postgres;Password=postgres",
       ConnectionStrings__ClickHouse:
         "Host=clickhouse;Port=8123;Username=default;password=;Database=default;Compression=false",
+      Releval__BaseUrl: "http://localhost:8080",
       JwtSettings__Issuer: "https://releval.co",
       JwtSettings__Audience: "https://releval.co",
       JwtSettings__ExpireTimeSpan: "01:00:00",
